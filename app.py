@@ -8,7 +8,7 @@ st.title("AI Call Audit Tool")
 
 with st.sidebar:
     api_key = st.text_input("Gemini API key (free)", type="password")
-    model = st.text_input("Model name", value="gemini-2.5-flash")
+    model = st.text_input("Model name", value="gemini-3.8-flash")
     gap = st.slider("Seconds between calls (avoid rate limits)", 0, 30, 8)
     qa_name = st.text_input("QA name")
 
